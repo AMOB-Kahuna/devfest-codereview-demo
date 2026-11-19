@@ -6,9 +6,9 @@
   "license": "Apache-2.0",
   "scripts": {
     "predev": "node seed-database.js",
-    "dev": "tsx server.ts",
+    "dev": "node init && tsx server.ts",
     "seed": "node seed-database.js",
-    "build": "vite build",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",
