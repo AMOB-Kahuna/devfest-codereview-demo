@@ -2,7 +2,6 @@ node_modules
 dist
 leads.db
 leads.db-*
-.env*
 !.env.example
 code_review.md
 .agents/*
@@ -10,3 +9,4 @@ code_review.md
 !.agents/skills/
 .DS_Store
 *.log
+config.bat

@@ -6,9 +6,9 @@
   "license": "Apache-2.0",
   "scripts": {
     "predev": "node seed-database.js",
-    "dev": "tsx server.ts",
+    "dev": "node init && tsx server.ts",
     "seed": "node seed-database.js",
-    "build": "vite build",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",
@@ -49,5 +49,12 @@
     "tsx": "^4.23.15",
     "typescript": "~5.8.2",
     "vite": "^6.4.6"
+  },
+  "allowScripts": {
+    "@google/genai@1.52.0": true,
+    "better-sqlite3@12.11.1": true,
+    "esbuild@0.28.2": true,
+    "esbuild@0.25.12": true,
+    "protobufjs@7.6.6": true
   }
 }
